@@ -23,11 +23,11 @@ ul {
 
 li {
     margin: 4px 0;
-    cursor: pointer;
 }
 
 .category {
     font-weight: bold;
+    cursor: pointer;
 }
 
 .toggle::before {
@@ -42,28 +42,44 @@ li {
 .hidden {
     display: none;
 }
+
+.error {
+    color: red;
+    font-weight: bold;
+}
 </style>
 </head>
 <body>
 
 <h1>Opgavekategorier</h1>
-<div id="output"></div>
+<div id="output">Indlæser...</div>
 
 <script>
 async function loadXML() {
     try {
-        const response = await fetch("katagorier.xml");
+        const response = await fetch("./kategorier.xml", { cache: "no-store" });
+
+        if (!response.ok) {
+            throw new Error("XML ikke fundet");
+        }
+
         const text = await response.text();
         const parser = new DOMParser();
         const xml = parser.parseFromString(text, "text/xml");
 
         const root = xml.querySelector("categories");
-        const container = document.getElementById("output");
 
+        if (!root) {
+            throw new Error("Forkert XML-struktur");
+        }
+
+        const container = document.getElementById("output");
+        container.innerHTML = "";
         container.appendChild(renderCategories(root));
+
     } catch (error) {
         document.getElementById("output").innerHTML =
-            "<p>Kunne ikke indlæse XML. Kør via lokal server.</p>";
+            "<p class='error'>Kunne ikke indlæse kategorier.xml</p>";
         console.error(error);
     }
 }
@@ -77,23 +93,24 @@ function renderCategories(xmlNode) {
 
         const span = document.createElement("span");
         span.textContent = name;
-        span.classList.add("toggle");
-
-        li.appendChild(span);
 
         const children = category.querySelectorAll(":scope > category");
+
         if (children.length > 0) {
+            span.classList.add("category", "toggle");
+
             const childList = renderCategories(category);
             childList.classList.add("hidden");
-            li.appendChild(childList);
 
             span.addEventListener("click", () => {
                 childList.classList.toggle("hidden");
                 li.classList.toggle("open");
             });
+
+            li.appendChild(span);
+            li.appendChild(childList);
         } else {
-            span.classList.remove("toggle");
-            span.style.cursor = "default";
+            li.textContent = name;
         }
 
         ul.appendChild(li);
