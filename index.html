@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opgavekategorier</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+li {
+    margin: 4px 0;
+    cursor: pointer;
+}
+
+.category {
+    font-weight: bold;
+}
+
+.toggle::before {
+    content: "▶ ";
+    font-size: 0.8em;
+}
+
+.open > .toggle::before {
+    content: "▼ ";
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+<body>
+
+<h1>Opgavekategorier</h1>
+<div id="output"></div>
+
+<script>
+async function loadXML() {
+    try {
+        const response = await fetch("data.xml");
+        const text = await response.text();
+        const parser = new DOMParser();
+        const xml = parser.parseFromString(text, "text/xml");
+
+        const root = xml.querySelector("categories");
+        const container = document.getElementById("output");
+
+        container.appendChild(renderCategories(root));
+    } catch (error) {
+        document.getElementById("output").innerHTML =
+            "<p>Kunne ikke indlæse XML. Kør via lokal server.</p>";
+        console.error(error);
+    }
+}
+
+function renderCategories(xmlNode) {
+    const ul = document.createElement("ul");
+
+    xmlNode.querySelectorAll(":scope > category").forEach(category => {
+        const li = document.createElement("li");
+        const name = category.getAttribute("name");
+
+        const span = document.createElement("span");
+        span.textContent = name;
+        span.classList.add("toggle");
+
+        li.appendChild(span);
+
+        const children = category.querySelectorAll(":scope > category");
+        if (children.length > 0) {
+            const childList = renderCategories(category);
+            childList.classList.add("hidden");
+            li.appendChild(childList);
+
+            span.addEventListener("click", () => {
+                childList.classList.toggle("hidden");
+                li.classList.toggle("open");
+            });
+        } else {
+            span.classList.remove("toggle");
+            span.style.cursor = "default";
+        }
+
+        ul.appendChild(li);
+    });
+
+    return ul;
+}
+
+loadXML();
+</script>
+
+</body>
+</html>

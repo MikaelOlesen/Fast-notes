@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<categories>
+
+    <!-- 1. Praktiske husholdningsopgaver -->
+    <category name="Praktiske husholdningsopgaver">
+        <category name="Rengøring">
+            <category name="Støvsuge"/>
+            <category name="Vaske gulv"/>
+            <category name="Tørre støv af"/>
+            <category name="Rengøre badeværelse"/>
+            <category name="Skifte sengetøj"/>
+        </category>
+        <category name="Tøjvask">
+            <category name="Sortere tøj"/>
+            <category name="Vaske"/>
+            <category name="Hænge op / tørretumble"/>
+            <category name="Lægge sammen"/>
+            <category name="Lægge på plads"/>
+        </category>
+        <category name="Madlavning">
+            <category name="Planlægge måltider"/>
+            <category name="Lave indkøbsliste"/>
+            <category name="Forberede råvarer"/>
+            <category name="Tilberede mad"/>
+            <category name="Rydde op efterfølgende"/>
+        </category>
+        <category name="Indkøb">
+            <category name="Tjekke hvad der mangler"/>
+            <category name="Sammenligne priser"/>
+            <category name="Transport til/fra butik"/>
+            <category name="Pakke varer ud"/>
+        </category>
+        <category name="Reparationer">
+            <category name="Identificere problemet"/>
+            <category name="Købe materialer"/>
+            <category name="Udføre reparation"/>
+            <category name="Oprydning efter arbejdet"/>
+        </category>
+    </category>
+
+    <!-- 2. Arbejdsrelaterede opgaver -->
+    <category name="Arbejdsrelaterede opgaver">
+        <category name="Planlægning">
+            <category name="Prioritere opgaver"/>
+            <category name="Lave to-do liste"/>
+            <category name="Tidsestimere"/>
+            <category name="Booke møder"/>
+        </category>
+        <category name="Møder">
+            <category name="Forberede dagsorden"/>
+            <category name="Læse materiale"/>
+            <category name="Deltage aktivt"/>
+            <category name="Skrive referat"/>
+            <category name="Følge op"/>
+        </category>
+        <category name="Faglig fordybelse">
+            <category name="Læse fagstof"/>
+            <category name="Tage noter"/>
+            <category name="Afprøve ny viden"/>
+            <category name="Evaluere resultater"/>
+        </category>
+        <category name="Dokumentation">
+            <category name="Skrive rapport"/>
+            <category name="Journalisere"/>
+            <category name="Arkivere"/>
+            <category name="Sende videre"/>
+        </category>
+    </category>
+
+    <!-- 3. Administrative og økonomiske opgaver -->
+    <category name="Administrative og økonomiske opgaver">
+        <category name="Regninger">
+            <category name="Åbne digital post"/>
+            <category name="Tjekke forfaldsdato"/>
+            <category name="Godkende betaling"/>
+            <category name="Arkivere kvittering"/>
+        </category>
+        <category name="Budget">
+            <category name="Opgøre indtægter"/>
+            <category name="Registrere udgifter"/>
+            <category name="Justere forbrug"/>
+            <category name="Lægge opsparing"/>
+        </category>
+        <category name="Offentlig kontakt">
+            <category name="Logge på selvbetjening"/>
+            <category name="Udfylde formularer"/>
+            <category name="Vedhæfte dokumentation"/>
+            <category name="Følge op på svar"/>
+        </category>
+    </category>
+
+    <!-- 4. Relationelle opgaver -->
+    <category name="Relationelle opgaver">
+        <category name="Familie">
+            <category name="Lytte aktivt"/>
+            <category name="Koordinere aftaler"/>
+            <category name="Planlægge samvær"/>
+            <category name="Give støtte"/>
+        </category>
+        <category name="Venskaber">
+            <category name="Tage initiativ"/>
+            <category name="Holde kontakt"/>
+            <category name="Mødes fysisk"/>
+            <category name="Huske mærkedage"/>
+        </category>
+        <category name="Konflikter">
+            <category name="Identificere problemet"/>
+            <category name="Tage samtalen"/>
+            <category name="Lytte"/>
+            <category name="Indgå kompromis"/>
+        </category>
+    </category>
+
+    <!-- 5. Mentale og følelsesmæssige opgaver -->
+    <category name="Mentale og følelsesmæssige opgaver">
+        <category name="Beslutninger">
+            <category name="Indsamle information"/>
+            <category name="Afveje fordele/ulemper"/>
+            <category name="Mærke efter"/>
+            <category name="Tage valg"/>
+        </category>
+        <category name="Bekymringer">
+            <category name="Identificere frygt"/>
+            <category name="Skelne mellem reel/ikke-reel risiko"/>
+            <category name="Handle hvor muligt"/>
+            <category name="Give slip hvor ikke muligt"/>
+        </category>
+        <category name="Selvrefleksion">
+            <category name="Evaluere egen adfærd"/>
+            <category name="Justere kurs"/>
+            <category name="Sætte grænser"/>
+        </category>
+    </category>
+
+    <!-- 6. Sundhedsrelaterede opgaver -->
+    <category name="Sundhedsrelaterede opgaver">
+        <category name="Lægebesøg">
+            <category name="Bestille tid"/>
+            <category name="Forberede spørgsmål"/>
+            <category name="Møde op"/>
+            <category name="Følge behandlingsplan"/>
+        </category>
+        <category name="Motion">
+            <category name="Planlægge træning"/>
+            <category name="Gennemføre"/>
+            <category name="Restituere"/>
+        </category>
+        <category name="Medicinhåndtering">
+            <category name="Huske tider"/>
+            <category name="Forny recepter"/>
+            <category name="Observere bivirkninger"/>
+        </category>
+    </category>
+
+    <!-- 7. Vedligehold og organisering -->
+    <category name="Vedligehold og organisering">
+        <category name="Oprydning">
+            <category name="Sortere"/>
+            <category name="Smide ud"/>
+            <category name="Organisere"/>
+            <category name="Vedligeholde system"/>
+        </category>
+        <category name="Digital orden">
+            <category name="Rydde mails"/>
+            <category name="Strukturere filer"/>
+            <category name="Opdatere software"/>
+            <category name="Tage backup"/>
+        </category>
+    </category>
+
+    <!-- 8. Personlig udvikling -->
+    <category name="Personlig udvikling">
+        <category name="Læring">
+            <category name="Vælge emne"/>
+            <category name="Sætte mål"/>
+            <category name="Øve regelmæssigt"/>
+            <category name="Evaluere fremskridt"/>
+        </category>
+        <category name="Kreativitet">
+            <category name="Idéudvikling"/>
+            <category name="Skabe"/>
+            <category name="Redigere"/>
+            <category name="Dele"/>
+        </category>
+    </category>
+
+    <!-- 9. Beslutnings- og transitionsopgaver -->
+    <category name="Beslutnings- og transitionsopgaver">
+        <category name="Jobskifte / Pension / Livsomlægning">
+            <category name="Afklare værdier"/>
+            <category name="Indhente rådgivning"/>
+            <category name="Lave økonomisk overblik"/>
+            <category name="Tale med relevante personer"/>
+            <category name="Træffe beslutning"/>
+            <category name="Implementere forandring"/>
+            <category name="Tilpasse sig ny identitet"/>
+        </category>
+    </category>
+
+</categories>
