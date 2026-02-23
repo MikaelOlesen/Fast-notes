@@ -52,7 +52,7 @@ li {
 <script>
 async function loadXML() {
     try {
-        const response = await fetch("data.xml");
+        const response = await fetch("katagorier.xml");
         const text = await response.text();
         const parser = new DOMParser();
         const xml = parser.parseFromString(text, "text/xml");
